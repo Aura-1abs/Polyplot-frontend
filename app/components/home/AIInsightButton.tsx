@@ -232,7 +232,7 @@ export default function AIInsightButton() {
           {/* 消息历史记录 - 可滚动 */}
           {messages.length > 0 && (
             <>
-              <div ref={messagesContainerRef} className="flex-1 overflow-y-auto p-5 space-y-3 scrollbar-hide">
+              <div ref={messagesContainerRef} className="flex-1 overflow-y-auto p-5 space-y-3 scrollbar-hover">
                 {messages.map((msg) => (
                   <div
                     key={msg.id}
